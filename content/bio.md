@@ -1,5 +1,5 @@
-I am a PhD student at the School of Science, University of Example, advised by [Prof. Advisor One](https://example.com) and [Dr. Advisor Two](https://example.com).
+I am currently a postdoctoral fellow at Peking University, working with [Prof. Heping (Peace) Cheng](https://nbic.pku.edu.cn/en/Faculty/Researchers/PrincipalInvestigators/ea183213a8814b5a841d2470f6d492a8.htm) and [Prof. Xianhua Wang](https://www.researchgate.net/profile/Xianhua-Wang-2).
 
-Prior to this, I obtained a BSc degree with First Class Honours in Natural Science from the University of Example.
+Prior to this, I received my Ph.D. in Integrated Life Sciences from Peking University in 2024 under the supervision of [Prof. Heping (Peace) Cheng](https://nbic.pku.edu.cn/en/Faculty/Researchers/PrincipalInvestigators/ea183213a8814b5a841d2470f6d492a8.htm).
 
-My current research focuses on investigating the mathematical principles of natural philosophy.
+My current research focuses on mitochondrial metabolism and redox signaling. I am open to postdoctoral opportunities starting around Fall 2026, particularly in mitochondria/redox biology and technology-driven labs developing chemical biology or imaging approaches.

@@ -3,9 +3,11 @@ title = "About"
 
 [profile]
 research_interests = [
-  "Computational Physics",
-  "Mathematical Principles",
-  "Proof of Theorems"
+  "Mitochondrial proteostasis",
+  "Redox-dependent signaling",
+  "Chemical biology (ABPP)", 
+  "Imaging"
+ 
 ]
 
 [[sections]]
@@ -19,7 +21,7 @@ id = "featured_publications"
 type = "publications"
 title = "Selected Publications"
 filter = "selected"
-limit = 5
+limit = 3
 
 [[sections]]
 id = "news"

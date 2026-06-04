@@ -1,0 +1,35 @@
+type = "card"
+title = "Presentations"
+description = "Selected talks, seminars, and poster presentations."
+
+[[items]]
+title = "Poster Presentation"
+subtitle = "Cell Symposia: Multifaceted Mitochondria, Glasgow, Scotland, UK."
+date = "Jun 2026"
+content = "A redox-coupled ROMO1-LONP1-SIRT3 axis controls hepatic lipid catabolism. "
+
+[[items]]
+title = "Invited Talk"
+subtitle = "Peking University Center for Advanced Training in Biology Academic Forum, Beijing, China"
+date = "Oct 2025"
+content = "A redox-coupled ROMO1-LONP1-SIRT3 axis controls hepatic lipid catabolism. "
+
+[[items]]
+title = "Poster Presentation"
+subtitle = "CSMB & Cell Press Conference on Metabolic Research, Innovation and Translation, Wenzhou, China."
+date = "Aug 2025"
+content = "A redox-coupled ROMO1-LONP1-SIRT3 axis controls hepatic lipid catabolism. "
+tags = ["Best Poster Award", "Selected for one-on-one meeting with Molecular Cell editor Dr. Heather Bisbee"]
+
+[[items]]
+title = "Oral Presentation"
+subtitle = "Annual Meeting of the Institute of Molecular Medicine, Peking University, Beijing, China."
+date = "Jan 2025"
+content = "The ROMO1-LONP1-SIRT3 axis promotes mitochondrial lipid catabolism through a redox-coupled cascade. "
+
+[[items]]
+title = "Poster Presentation"
+subtitle = "The Biennial Meeting of Society for Free Radical Research-Asia (SFRR-Asia), Beijing, China."
+date = "Oct 2024"
+content = "The ROMO1-LONP1-SIRT3 axis protects against hepatic steatosis via promoting mitochondrial lipid catabolism. "
+tags = ["Outstanding Poster Award"]

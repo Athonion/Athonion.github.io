@@ -1,27 +1,38 @@
 type = "card"
 title = "Awards"
-description = "Honors and awards I have received."
+description = "Selected honors and awards."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
+title = "Best Poster Award"
+subtitle = "CSMB & Cell Press Conference on Metabolic Research, Innovation and Translation"
 date = "2025"
-content = "Description of the award."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
+title = "Outstanding Poster Award"
+subtitle = "SFRR-Asia & Chinese National Conference of Redox Biology and Medicine"
 date = "2024"
-content = "Description of the award."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
+title = "Award for Scientific Research"
+subtitle = "Peking University"
 date = "2023"
-content = "Description of the award."
 
 [[items]]
-title = "Example Award"
-subtitle = "Organization"
+title = "Award for Academic Excellence"
+subtitle = "Peking University"
 date = "2022"
-content = "Description of the award."
+
+[[items]]
+title = "Top Ten University Graduates"
+subtitle = "Northwest A&F University"
+date = "2019"
+
+[[items]]
+title = "First Prize"
+subtitle = "China National Undergraduate Life Science Contest"
+date = "2018"
+
+[[items]]
+title = "China National Scholarship"
+subtitle = "Ministry of Education, P.R. China"
+date = "2017, 2016"
