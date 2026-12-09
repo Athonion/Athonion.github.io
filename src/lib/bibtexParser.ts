@@ -38,9 +38,10 @@ const monthMapping: Record<string, number> = {
 
 export function parseBibTeX(bibtexContent: string, locale?: string): Publication[] {
   const highlightNames = getHighlightNames(locale);
-  const entries = bibtexParse.toJSON(bibtexContent);
+  const entries: Array<{ entryType: string; citationKey: string; entryTags: Record<string, string> }> =
+    bibtexParse.toJSON(bibtexContent);
 
-  return entries.map((entry: { entryType: string; citationKey: string; entryTags: Record<string, string> }, index: number) => {
+  const publications = entries.map((entry, index): Publication => {
     const tags = entry.entryTags;
 
     // Parse authors
@@ -93,7 +94,7 @@ export function parseBibTeX(bibtexContent: string, locale?: string): Publication
       preview,
 
       // Store original BibTeX (excluding custom fields)
-      bibtex: reconstructBibTeX(entry, ['selected', 'preview', 'description', 'keywords', 'code']),
+      bibtex: reconstructBibTeX(entry, ['selected', 'preview', 'description', 'keywords', 'code', 'display_after']),
     };
 
     // Clean up undefined fields
@@ -119,6 +120,19 @@ export function parseBibTeX(bibtexContent: string, locale?: string): Publication
     // Sort by month descending (December to January)
     return monthB - monthA;
   });
+
+  // Apply explicit display placement without changing citation dates.
+  for (const { citationKey, entryTags } of entries) {
+    const target = entryTags.display_after?.trim();
+    if (!target || target === citationKey) continue;
+    const from = publications.findIndex(pub => pub.id === citationKey);
+    const after = publications.findIndex(pub => pub.id === target);
+    if (from < 0 || after < 0) continue;
+    const [publication] = publications.splice(from, 1);
+    publications.splice(after + (from > after ? 1 : 0), 0, publication);
+  }
+
+  return publications;
 }
 
 function getHighlightNames(locale?: string): string[] {
