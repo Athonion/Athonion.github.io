@@ -2,4 +2,4 @@ I am currently a postdoctoral fellow at Peking University, working with [Prof. H
 
 Prior to this, I received my Ph.D. in Integrated Life Sciences from Peking University in 2024 under the supervision of [Prof. Heping (Peace) Cheng](https://nbic.pku.edu.cn/en/Faculty/Researchers/PrincipalInvestigators/ea183213a8814b5a841d2470f6d492a8.htm).
 
-My current research focuses on mitochondrial metabolism and redox signaling. I am open to postdoctoral opportunities starting around Fall 2026, particularly in mitochondria/redox biology and technology-driven labs developing chemical biology or imaging approaches.
+My current research focuses on mitochondrial metabolism and redox signaling. I am open to postdoctoral opportunities starting in mid-2027, particularly in mitochondria/redox biology and technology-driven labs developing chemical biology or imaging approaches.
